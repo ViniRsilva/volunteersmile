@@ -1,24 +1,9 @@
-import { View, Text } from '@/components/Themed';
-import { StyleSheet } from 'react-native';
+import { View, Text } from "react-native";
 
 export default function profile() {
   return (
-    <View style={style.container}>
-      <Text style={style.title}>Profile</Text>
+    <View>
+      <Text>Profile</Text>
     </View>
   );
 }
-
-const style = StyleSheet.create({
-  container: {
-    flex: 1,
-    justifyContent: 'center',
-    alignItems: 'center'
-  },
-
-  title: {
-    color: 'purple',
-    fontSize: 50,
-    fontWeight: 'bold'
-  }
-});
